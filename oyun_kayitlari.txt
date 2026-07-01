@@ -1,0 +1,2294 @@
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı, 5 hasar verdi.
+StandartDusmanObjesi(Clone) üsse ulaştı, 5 hasar verdi.
+StandartDusmanObjesi(Clone) üsse ulaştı, 5 hasar verdi.
+StandartDusmanObjesi(Clone) üsse ulaştı, 5 hasar verdi.
+StandartDusmanObjesi(Clone) üsse ulaştı, 5 hasar verdi.
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+Dalga 4 başladı!
+Dalga 4 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 5 başladı!
+Dalga 5 bitti!
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 6 başladı!
+Dalga 6 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 1 başladı!
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 1 başladı!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+Dalga 1 bitti!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 3 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) öldü → +15 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+ZirhliDusmanObjesi(Clone) öldü → +20 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) öldü → +15 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 3 başladı!
+Dalga 3 bitti!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) öldü → +10 para
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 başladı!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+StandartDusmanObjesi(Clone) öldü → +10 para
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) öldü → +10 para
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+Dalga 3 başladı!
+Dalga 3 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 1 başladı!
+Dalga 1 bitti!
+Dalga 2 başladı!
+Dalga 2 bitti!
+UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 3 başladı!
+Dalga 3 bitti!
+StandartDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+Dalga 1 başladı!
+Dalga 1 bitti!

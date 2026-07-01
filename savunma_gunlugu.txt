@@ -1,0 +1,121 @@
+=== Savunma Günlüğü ===
+Simülasyon Başladı. Senaryo: 'Fetih 1453'. Başlangıç Can: 100, Para: 200.
+[19:54:53] Dalga 1 başladı!
+[19:54:53] Düşman 'StandartDusman-ID101' (Tip: StandartDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:54:56] Düşman 'StandartDusman-ID102' (Tip: StandartDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:54:59] Düşman 'StandartDusman-ID103' (Tip: StandartDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:02] Düşman 'UcanDusman-ID104' (Tip: UcanDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:05] Düşman 'ZirhliDusman-ID105' (Tip: ZirhliDusman, Can: 75/75, Zırh:100) haritaya girdi.
+[19:55:05] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:06] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:06] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:07] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:08] StandartDusmanObjesi(Clone) öldü → +10 para
+[19:55:08] Dalga 1 bitti!
+[19:55:08] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:09] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:09] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:10] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:10] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:11] StandartDusmanObjesi(Clone) öldü → +10 para
+[19:55:11] Dalga 2 başladı!
+[19:55:11] Düşman 'StandartDusman-ID106' (Tip: StandartDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:11] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:12] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:12] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:13] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:14] StandartDusmanObjesi(Clone) öldü → +10 para
+[19:55:14] Düşman 'StandartDusman-ID107' (Tip: StandartDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:17] Düşman 'ZirhliDusman-ID108' (Tip: ZirhliDusman, Can: 75/75, Zırh:100) haritaya girdi.
+[19:55:19] UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+[19:55:20] Düşman 'ZirhliDusman-ID109' (Tip: ZirhliDusman, Can: 75/75, Zırh:100) haritaya girdi.
+[19:55:23] Düşman 'ZirhliDusman-ID110' (Tip: ZirhliDusman, Can: 75/75, Zırh:100) haritaya girdi.
+[19:55:23] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:24] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:25] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:26] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:26] StandartDusmanObjesi(Clone) öldü → +10 para
+[19:55:26] Düşman 'ZirhliDusman-ID111' (Tip: ZirhliDusman, Can: 75/75, Zırh:100) haritaya girdi.
+[19:55:26] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:27] Kule 'OkcuKulesi(Clone)', 'StandartDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:28] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:29] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'StandartDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:29] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 70/75.
+[19:55:29] StandartDusmanObjesi(Clone) öldü → +10 para
+[19:55:29] Düşman 'UcanDusman-ID112' (Tip: UcanDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:30] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 68/75.
+[19:55:31] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 66/75.
+[19:55:31] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:32] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 54/75.
+[19:55:32] Düşman 'UcanDusman-ID113' (Tip: UcanDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:33] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:34] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:35] Düşman 'UcanDusman-ID114' (Tip: UcanDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:36] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:37] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:38] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:38] Düşman 'UcanDusman-ID115' (Tip: UcanDusman, Can: 50/50, Zırh:0) haritaya girdi.
+[19:55:39] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:39] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:40] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 2/75.
+[19:55:40] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:41] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 0/75.
+[19:55:41] Dalga 2 bitti!
+[19:55:41] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 30/50.
+[19:55:42] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 70/75.
+[19:55:43] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 20/50.
+[19:55:43] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:43] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 68/75.
+[19:55:44] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 10/50.
+[19:55:44] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:45] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 0/75.
+[19:55:45] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:45] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 70/75.
+[19:55:46] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 0/75.
+[19:55:46] ZirhliDusmanObjesi(Clone) öldü → +20 para
+[19:55:46] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:46] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 68/75.
+[19:55:47] UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+[19:55:47] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 20/50.
+[19:55:47] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 40/50.
+[19:55:48] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 10/50.
+[19:55:48] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:48] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 70/75.
+[19:55:49] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 0/50.
+[19:55:49] UcanDusmanObjesi(Clone) öldü → +15 para
+[19:55:49] UcanDusmanObjesi(Clone) üsse ulaştı → 5 hasar!
+[19:55:49] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:49] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 68/75.
+[19:55:50] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 10/50.
+[19:55:50] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 70/75.
+[19:55:51] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:51] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 68/75.
+[19:55:51] Kule 'OkcuKulesi(Clone)', 'UcanDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 10. Kalan Can: 0/50.
+[19:55:51] UcanDusmanObjesi(Clone) öldü → +15 para
+[19:55:52] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:52] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 6/75.
+[19:55:54] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:55] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 56/75.
+[19:55:55] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:56] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 54/75.
+[19:55:57] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 4/75.
+[19:55:57] Kule 'TopKulesi(Clone)' (Top), alan vuruşu yaptı. Merkez hedef: 'ZirhliDusmanObjesi(Clone)', taban hasar: 20, patlama yarıçapı: 1,5 birim. (Yakındaki düşmanlar da hasar aldı).
+[19:55:58] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 2/75.
+[19:55:59] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 0/75.
+[19:56:00] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 52/75.
+[19:56:01] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 50/75.
+[19:56:02] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 48/75.
+[19:56:03] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 46/75.
+[19:56:03] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 44/75.
+[19:56:04] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 42/75.
+[19:56:04] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 40/75.
+[19:56:05] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 56/75.
+[19:56:05] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 38/75.
+[19:56:06] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 54/75.
+[19:56:06] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 52/75.
+[19:56:07] Kule 'OkcuKulesi(Clone)', 'ZirhliDusmanObjesi(Clone)'i hedefledi (öncelik: üss'e en yakın). Okçu atışı: Taban 10 → Net Hasar 5. Kalan Can: 50/75.
+[19:56:08] ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+[19:56:10] ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+[19:56:13] ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+[19:56:16] ZirhliDusmanObjesi(Clone) üsse ulaştı → 10 hasar!
+[19:56:16] Oyun bitti: TÜM DALGALAR SAVUNULDU. Oyuncu kazandı.
